@@ -1,1 +1,16 @@
 Welcome to the dauphine-demo wiki!
+
+Some useful links...
+
+GitHub: https://github.com/alex-estela/dauphine-demo
+Waffle: https://waffle.io/alex-estela/dauphine-demo
+Jenkins: https://jenkins-cultureproduit.rhcloud.com
+Javadoc: https://jenkins-cultureproduit.rhcloud.com/job/dauphine-demo-build/javadoc
+Sonar: http://deploy-cultureproduit.rhcloud.com/sonar
+Demo: http://deploy-cultureproduit.rhcloud.com/dauphine-demo
+Slack: https://cultureproduit.slack.com
+
+Some procedures...
+
+Don't forget to reference the GitHub issue in your tickets! e.g. "#123 modified some file for some reason"
+Don't forget to write tests to ensure code quality! 
