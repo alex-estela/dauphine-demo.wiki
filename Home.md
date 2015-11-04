@@ -13,4 +13,6 @@
 ## Some procedures...
 
 * Don't forget to reference the GitHub issue in your tickets! e.g. "#123 modified some file for some reason"
-* Don't forget to write tests to ensure code quality! 
+* Don't forget to write tests to ensure code quality! Check the results in Sonar.
+* Don't forget to test manually the new features with the demo application!
+* Don't forget to follow the results of the continuous integration in the Slack channel!
