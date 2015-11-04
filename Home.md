@@ -12,6 +12,7 @@
 
 ## Some procedures...
 
+* Don't forget to write stories in Waffle with the proper format! e.g. "As a visitor I want to be able to log in to go to the signed-in homepage"
 * Don't forget to reference the GitHub issue in your tickets! e.g. "#123 modified some file for some reason"
 * Don't forget to write tests to ensure code quality! Check the results in Sonar.
 * Don't forget to test manually the new features with the demo application!
